@@ -1,0 +1,7 @@
+myenv/
+__pycache__/
+*.jpg
+*.png
+.env
+backend/powerbank.db
+.DS_Store
